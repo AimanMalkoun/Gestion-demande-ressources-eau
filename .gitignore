@@ -1,14 +1,20 @@
-# Eclipse build output
-/bin/
-*.class
+# Maven build output
+/target/
 
 # Built application
+*.class
 *.jar
 *.exe
+!/.mvn/wrapper/*.jar
+
+# Eclipse files (Eclipse recreates them when the project is imported as a Maven project)
+.classpath
+.project
+.settings/
+/bin/
 
 # Runtime data: the SQLite database and temporary files are created when the app runs.
 # They hold applicants' personal data and must never be committed.
-/src/
-/SQLiteDB/
-/tempFiles/
+/src/SQLiteDB/
+/src/tempFiles/
 *.sqlite

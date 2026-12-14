@@ -13,3 +13,7 @@
 *.class  binary
 *.sqlite binary
 *.pdf    binary
+
+# Maven Wrapper scripts: Windows script needs CRLF, Unix script needs LF
+*.cmd text eol=crlf
+mvnw  text eol=lf
