@@ -16,7 +16,7 @@ public class PointDeau {
 	}
 
 	/*
-	 * le constricteur de la classe initialisé par les attributs .
+	 * le constricteur de la classe initialisÃ© par les attributs .
 	 */
 
 	public PointDeau(String localisationPoint, float debit, float profondeur, float poinEau) {
@@ -29,7 +29,7 @@ public class PointDeau {
 	}
 
 	/*
-	 * le constricteur de la classe initialisé par l'objet PointDeau.
+	 * le constricteur de la classe initialisÃ© par l'objet PointDeau.
 	 */
 
 	public PointDeau(PointDeau pointDeau) {

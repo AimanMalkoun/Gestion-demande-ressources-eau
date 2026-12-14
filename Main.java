@@ -1,4 +1,5 @@
 
+import java.io.File;
 import java.io.IOException;
 
 import Classes.ExitApplication;
@@ -13,6 +14,9 @@ public class Main extends Application {
 
 	@Override
 	public void start(Stage primaryStage) throws IOException {
+		// the dashboard lists this folder on startup and crashes if it does not exist
+		new File("src/tempFiles").mkdirs();
+
 		try {
 
 			/*

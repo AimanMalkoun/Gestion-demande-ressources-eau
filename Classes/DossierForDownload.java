@@ -49,7 +49,7 @@ public class DossierForDownload {
 	
 
 	/*
-	 * le constricteur de la classe initialisé par les attributs .
+	 * le constricteur de la classe initialisÃ© par les attributs .
 	 */
 	
 	public DossierForDownload() {

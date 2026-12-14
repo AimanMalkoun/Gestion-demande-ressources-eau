@@ -1,0 +1,15 @@
+# Store text files with LF in the repository; Git converts on checkout as configured.
+* text=auto
+
+*.java text
+*.fxml text
+*.css  text
+*.md   text
+
+*.png    binary
+*.jpg    binary
+*.ttf    binary
+*.jar    binary
+*.class  binary
+*.sqlite binary
+*.pdf    binary

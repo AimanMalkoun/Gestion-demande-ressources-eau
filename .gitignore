@@ -1,1 +1,14 @@
+# Eclipse build output
 /bin/
+*.class
+
+# Built application
+*.jar
+*.exe
+
+# Runtime data: the SQLite database and temporary files are created when the app runs.
+# They hold applicants' personal data and must never be committed.
+/src/
+/SQLiteDB/
+/tempFiles/
+*.sqlite
